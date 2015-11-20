@@ -1,3 +1,5 @@
+# ledstripstudio
+
 ## Ideas
 
 #### Spectrum effects
