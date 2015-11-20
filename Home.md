@@ -25,4 +25,4 @@
 
 ##### Related
 - FFTS, https://github.com/linkotec/ffts
-- https://aubio.org/, https://aubio.org/ofxAubio/
+- aubio, https://aubio.org/, https://aubio.org/ofxAubio/
