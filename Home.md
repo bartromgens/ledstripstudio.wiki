@@ -1,16 +1,5 @@
 # ledstripstudio
 
-## Ideas
-
-#### Spectrum effects
-- Map frequency spectrum directly on strip, led number corresponds to frequency band
-
-#### Tone effects
-- Brightness of tone history related to current tone brightness
-
-#### Beat effects
-- Shoot beats through ledstrip as fast moving dots, combine with tone and spectrum effects 
-
 ## References
 
 #### Theory
